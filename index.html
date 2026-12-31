@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Something for You &#10084;&#65039;</title>
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=18" />
+</head>
+<body>
+  <!-- Warm Editorial Ambient Background -->
+  <div class="luxury-ambient" aria-hidden="true">
+    <div class="ambient-glow glow-a"></div>
+    <div class="ambient-glow glow-b"></div>
+    <canvas id="stardust-canvas"></canvas>
+  </div>
+
+  <!-- ======================================================================
+       STAGE 1: Interactive Bow & Arrow + Glowing Red Luxury Heart
+       ====================================================================== -->
+  <section id="stage-bow" class="stage stage-bow active" aria-label="Pull and Release Surprise">
+<canvas id="bow-canvas" class="bow-canvas"></canvas>
+
+    <!-- Glowing Red Luxury Heart Target -->
+    <div id="heart-target" class="heart-target" aria-hidden="true">
+      <div class="bow-top-caption">A Little Something for You</div>
+      <div class="heart-aura"></div>
+      <div class="heart-3d">
+        <svg viewBox="0 0 220 200" class="heart-svg">
+          <defs>
+            <radialGradient id="heartGrad" cx="34%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#fff0f6" />
+              <stop offset="24%" stop-color="#ff85b3" />
+              <stop offset="58%" stop-color="#ff478c" />
+              <stop offset="86%" stop-color="#d61f69" />
+              <stop offset="100%" stop-color="#a81450" />
+            </radialGradient>
+            <linearGradient id="heartRim" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffe7bd" stop-opacity="0.75" />
+              <stop offset="45%" stop-color="#ff7aa2" stop-opacity="0.25" />
+              <stop offset="100%" stop-color="#ffd28a" stop-opacity="0.55" />
+            </linearGradient>
+            <radialGradient id="heartShine" cx="30%" cy="24%" r="26%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.95)" />
+              <stop offset="55%" stop-color="rgba(255,235,240,0.35)" />
+              <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+            </radialGradient>
+          </defs>
+          <path
+            d="M110 186 C110 186 16 126 16 60 C16 28 42 8 70 8 C89 8 104 19 110 32 C116 19 131 8 150 8 C178 8 204 28 204 60 C204 126 110 186 110 186 Z"
+            fill="url(#heartGrad)"
+            stroke="url(#heartRim)"
+            stroke-width="2.5"
+          />
+          <ellipse cx="70" cy="48" rx="22" ry="12" transform="rotate(-28 70 48)" fill="url(#heartShine)" />
+          <circle cx="152" cy="46" r="6" fill="rgba(255,240,245,0.45)" />
+        </svg>
+      </div>
+      <div class="heart-shadow"></div>
+    </div>
+
+    <div id="pull-hint" class="pull-hint">
+      <span>PULL &amp; RELEASE</span>
+      <small>(or tap the bow)</small>
+    </div>
+
+    <div id="crimson-wash" class="crimson-wash" aria-hidden="true"></div>
+  </section>
+
+  <!-- ======================================================================
+       STAGE 2: Crimson Editorial Celebration Screen
+       ====================================================================== -->
+  <section id="stage-celebration" class="stage stage-celebration" aria-hidden="true">
+    <div class="celebration-inner">
+      <p class="celeb-eyebrow">with deepest gratitude...</p>
+      <h1 class="celeb-title">
+        Thank You<br />
+        <span class="celeb-name-glow">Sruthi Nga!!</span>
+      </h1>
+      <p class="celeb-subtitle">someone made my day a little sweeter &#10084;&#65039;</p>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       STAGE 3: Top-to-Bottom Heart-Leaf Tree + Thank You Message & Cake
+       ====================================================================== -->
+  <section id="stage-finale" class="stage stage-finale" aria-hidden="true">
+    <div class="finale-layout">
+      <!-- Left Side: Thank You Card -->
+      <div class="finale-left">
+        <p class="finale-eyebrow">and... thank you from the heart</p>
+        <h2 class="finale-heading">
+          Thank You So Much,<br />
+          <span class="finale-name-glow">Sruthi Nga!!</span>
+        </h2>
+
+        <div class="finale-message">
+          <p>
+            Some surprises are more than just gifts. They bring happiness, create beautiful
+            memories, and make an ordinary day feel special.
+          </p>
+          <p>
+            Thank you for the lovely cake and for making my day sweeter. I genuinely appreciate
+            your kindness and thoughtfulness.
+          </p>
+          <p>
+            It's not just about the cake; it's about the beautiful gesture behind it.
+          </p>
+          <p class="finale-highlight">
+            Feeling truly happy and grateful! &#10084;&#65039;
+          </p>
+        </div>
+
+        <div class="finale-footer">
+          <span class="finale-signature">With a grateful heart &#10084;&#65039;</span>
+          <button id="replay-btn" class="replay-pill" type="button">
+            &#8635; Replay Surprise
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Side: Top-to-Bottom Heart-Leaf Tree + Cake Keepsake -->
+      <div class="finale-right">
+        <canvas id="tree-canvas" class="tree-canvas" aria-hidden="true"></canvas>
+
+        <figure id="cake-keepsake" class="cake-keepsake">
+          <div class="cake-pushpin" aria-hidden="true"></div>
+          <div class="cake-photo-wrap">
+            <img src="cake.jpg" alt="The lovely gift cake" class="cake-photo" />
+          </div>
+          <figcaption class="cake-note">A Sweet Memory to Remember &#127874;</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js?v=18"></script>
+</body>
+</html>
